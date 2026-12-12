@@ -1,0 +1,73 @@
+====================================================================
+  PÁGINA DE CUMPLEAÑOS PARA TATIANA — 273 FOTOS + 42 VIDEOS + MUÑECAS
+====================================================================
+
+¡Ya está lista para abrirse con doble clic después de extraer el ZIP!
+No hace falta instalar nada ni tener internet (solo las fuentes se ven más
+bonitas con internet; el resto va incrustado en el HTML).
+
+--------------------------------------------------------------------
+1) ABRIR LA PÁGINA
+--------------------------------------------------------------------
+
+OPCIÓN A — Usar tu carpeta "cumple/" que ya tienes:
+  Copia "cumple-tatiana.html" (o "index.html") dentro de tu carpeta "cumple/",
+  junto a tus carpetas "videos/" y "fotos/", y haz doble clic sobre el HTML.
+
+OPCIÓN B — Usar esta carpeta extraída del ZIP:
+  Haz doble clic en "cumple-tatiana.html" o en "index.html".
+  (Las 4 fotos de la historia, las 3 de las muñecas, estilos, música,
+   animaciones y confeti ya van dentro del archivo.)
+
+--------------------------------------------------------------------
+2) TUS 42 VIDEOS
+--------------------------------------------------------------------
+Crea la carpeta "videos/" junto al HTML y pon:
+  video1.mp4, video2.mp4, video3.mp4 ... video42.mp4
+La galería mostrará miniaturas reales de tus videos.
+
+--------------------------------------------------------------------
+3) TUS 273 FOTOS  (¡lo nuevo!)
+--------------------------------------------------------------------
+Crea la carpeta "fotos/" junto al HTML y pon:
+  foto1.jpg, foto2.jpg, foto3.jpg ... foto273.jpg
+También acepta .jpeg, .png y .webp.
+
+Si tus fotos tienen otros nombres (IMG_20260101.jpg, etc.), no pasa nada:
+abre la página, baja a "Las 273 fotos" y pulsa "Cargar nuestras fotos" o
+"Elegir carpeta". Se acomodan solas y aparecen al instante.
+
+La galería tiene:
+  - Las 273 fotos con contador y carga por tandas de 42.
+  - Filtros: Sonriendo / Enojadas / Viajes / En casa / Favoritas.
+  - Visor a pantalla completa con flechas (teclado ← →) y Escape.
+  - Botón "Foto sorpresa" y favoritas guardadas en el dispositivo.
+  - Corazón en cada foto para guardarla como favorita.
+
+--------------------------------------------------------------------
+4) LAS DOS MUÑECAS  (¡también lo nuevo!)
+--------------------------------------------------------------------
+Baja hasta "Dos muñecas, dos mundos":
+  - Rumi, la del cabello azul (K-pop Demon Hunters).
+  - Anna, la del cabello castaño (Frozen), con Elsa y Olaf incluidos.
+Con foto de las dos juntas, inventario oficial y certificado de adopción.
+
+--------------------------------------------------------------------
+5) EL CHISTE DE LAS FOTOS
+--------------------------------------------------------------------
+La sección roja ahora dice la verdad: "¿Y las fotos? Era broma".
+Explica que sí son 273 y enlaza directo a la galería. En la portada y en
+la historia también se mencionan las 273 fotos, los 42 videos y las 2 muñecas.
+
+--------------------------------------------------------------------
+6) PARA ENVIÁRSELA AL CELULAR SIN DESCARGAR NADA
+--------------------------------------------------------------------
+Arrastra a https://app.netlify.com/drop una carpeta que contenga:
+  index.html (o renombra cumple-tatiana.html a index.html)
+  videos/
+  fotos/
+Te dará un link para abrirla desde cualquier celular.
+
+Cualquier duda: todos los textos están en src/data/content.ts, las fotos
+y videos se cargan por nombre, y no hay que tocar código para usarla.
+====================================================================
